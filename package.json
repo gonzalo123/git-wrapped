@@ -1,0 +1,67 @@
+{
+  "name": "git-wrapped",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.13.0 <25"
+  },
+  "bin": {
+    "git-wrapped": "dist/cli/index.js"
+  },
+  "files": [
+    "dist",
+    "docs"
+  ],
+  "scripts": {
+    "wrapped": "tsx src/cli/index.ts",
+    "doctor": "npm run wrapped -- doctor",
+    "browser": "remotion browser ensure",
+    "demo": "npm run wrapped -- demo",
+    "studio": "tsx src/cli/examples.ts && remotion studio src/video/studio.tsx --props=.cache/examples.json",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests",
+    "build": "tsc -p tsconfig.build.json",
+    "prepack": "npm run build",
+    "test:render": "tsx tests/render.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/amazon-bedrock": "5.0.172",
+    "@ai-sdk/anthropic": "4.0.128",
+    "@ai-sdk/azure": "4.0.152",
+    "@ai-sdk/google": "4.0.149",
+    "@ai-sdk/openai": "4.0.144",
+    "@ai-sdk/openai-compatible": "3.0.112",
+    "@aws-sdk/credential-providers": "3.1197.0",
+    "@fontsource/archivo-black": "6.0.0",
+    "@fontsource/ibm-plex-mono": "6.0.0",
+    "@remotion/bundler": "4.0.551",
+    "@remotion/cli": "4.0.551",
+    "@remotion/player": "4.0.551",
+    "@remotion/renderer": "4.0.551",
+    "ai": "7.1.20",
+    "esbuild": "0.28.2",
+    "luxon": "3.7.2",
+    "octokit": "5.0.7",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551",
+    "sharp": "0.35.6",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@octokit/graphql-schema": "16.0.0",
+    "@types/luxon": "3.7.6",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "eslint": "10.17.0",
+    "graphql": "17.1.0",
+    "prettier": "3.10.3",
+    "tsx": "4.23.16",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.77.0",
+    "vitest": "5.1.2"
+  }
+}

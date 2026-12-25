@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "module": "NodeNext",
+    "target": "ES2024",
+    "strict": true,
+    "jsx": "react-jsx",
+    "skipLibCheck": true,
+    "rewriteRelativeImportExtensions": true,
+    "types": ["node", "react"],
+    "noUnusedLocals": true,
+    "noUnusedParameters": true
+  },
+  "include": ["src", "tests"]
+}
