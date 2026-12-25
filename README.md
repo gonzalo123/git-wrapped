@@ -10,9 +10,9 @@ Every December Spotify tells me which songs I’ve been listening to during the 
 
 So I built a small application with TypeScript. I called it Git Wrapped. It generates a video with [Remotion](https://www.remotion.dev/) and I can use Claude with Amazon Bedrock to prepare the script.
 
-Let me show you the second scene of my video.
+Here’s my Git Wrapped for 2026. Have a look at the second scene, about five seconds into the video.
 
-![Git Wrapped shows the same commit subject in coding-agent-playground, rust-payment-simulator and window-lab on December 10, 18 and 19.](docs/git-wrapped-repeat.jpg)
+https://github.com/user-attachments/assets/28d109dd-6f45-4e96-b093-73b107a19434
 
 If you follow this blog, you probably remember the [playground with Claude Code](https://gonzalo123.com/2026/12/14/embedding-claude-code-in-your-own-web-application-with-the-claude-agent-sdk/) and the [payment simulator with Rust](https://gonzalo123.com/2026/12/21/does-rust-make-more-sense-when-ai-writes-the-code-a-python-developers-experiment/). What do these two applications have in common with `window-lab`?
 
@@ -57,7 +57,11 @@ flowchart LR
     S -->|Count abc123 once| R["2 commits in 2 projects"]
 ```
 
-That’s why I use two hashes. I [group the commits](src/analysis/index.ts) by the hash of the subject. Within each group I pick at most one commit per repository and skip the SHAs I’ve already picked. In the screenshot I have three different SHAs in three different repositories.
+That’s why I use two hashes. I [group the commits](src/analysis/index.ts) by the hash of the subject. Within each group I pick at most one commit per repository and skip the SHAs I’ve already picked.
+
+Let’s pause the video. Here I have three different SHAs in three different repositories.
+
+![Git Wrapped shows the same commit subject in coding-agent-playground, rust-payment-simulator and window-lab on December 10, 18 and 19.](docs/git-wrapped-repeat.jpg)
 
 ## So, what do I send to Claude?
 
@@ -76,7 +80,14 @@ I prepare a [catalogue](src/story/editor.ts) with the stories I can tell about m
 
 Claude can decide which scenes to use, in which order, how long they last and which one deserves an award. I also give it a few punchlines to choose from. The names of the three repositories stay on my laptop.
 
-I ran the experiment in Spanish with Claude on Amazon Bedrock. I also generated an English version with `--no-ai` using the same snapshot. The screenshots in this post are from the English version.
+I ran the experiment in Spanish with Claude on Amazon Bedrock. Then I used the same snapshot to generate the English video at the beginning of this post with `--no-ai`.
+
+<details>
+<summary>Watch the original Spanish version with the storyboard by Claude</summary>
+
+https://github.com/user-attachments/assets/cf13c444-a490-4b3b-b27c-d318cf0f9bd6
+
+</details>
 
 ```mermaid
 flowchart TD
